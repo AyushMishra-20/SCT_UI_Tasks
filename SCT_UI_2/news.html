@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News App – Light/Dark Mode Screens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="news.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell">
+      <div class="brand">
+        <span class="dot dot-blue"></span>
+        <span class="dot dot-red"></span>
+        <span class="name">DailyPulse</span>
+      </div>
+      <div class="toggle-group" role="group" aria-label="Theme toggle">
+        <label class="toggle">
+          <input type="checkbox" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="track"></span>
+          <span class="thumb"></span>
+          <span class="toggle-label">Dark mode</span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <p class="eyebrow">Mobile high-fidelity</p>
+          <h1>Accessible light & dark reading screens.</h1>
+          <p class="lede">Dark mode toggle with contrast-safe palettes, comfortable typography, and minimized glare for late-night reading.</p>
+          <ul class="benefits">
+            <li>AA+ contrast on text vs. surfaces</li>
+            <li>Surface tiers to keep hierarchy clear</li>
+            <li>Reduced blue-light glow with deeper backgrounds</li>
+          </ul>
+        </div>
+        <div class="live-toggle-card">
+          <div class="toggle-group" role="group" aria-label="Theme toggle duplicate">
+            <label class="toggle">
+              <input type="checkbox" id="themeToggleCard" aria-label="Toggle dark mode (live preview)">
+              <span class="track"></span>
+              <span class="thumb"></span>
+              <span class="toggle-label">Toggle live preview</span>
+            </label>
+          </div>
+          <p class="note">Switch to see the live phone update between light and dark modes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="shell gallery-grid">
+        <div class="phone-col">
+          <p class="label">Light mode</p>
+          <div class="phone theme-light">
+            <div class="status-bar">
+              <span>9:41</span>
+              <span class="icons">📶 🔋</span>
+            </div>
+            <div class="top-bar">
+              <div class="logo">DP</div>
+              <div class="search">Search</div>
+              <div class="mode-indicator light">☀️</div>
+            </div>
+            <div class="headline-card">
+              <p class="tag">Top Story</p>
+              <h2>SpaceX schedules double launch window this weekend</h2>
+              <p class="meta">8m ago · Science</p>
+            </div>
+            <div class="list">
+              <div class="item">
+                <div>
+                  <p class="title">EU set to unveil new climate targets</p>
+                  <p class="meta">20m · World</p>
+                </div>
+                <span class="pill">Read</span>
+              </div>
+              <div class="item">
+                <div>
+                  <p class="title">How AI copilots change coding habits</p>
+                  <p class="meta">32m · Tech</p>
+                </div>
+                <span class="pill">Read</span>
+              </div>
+            </div>
+            <div class="reader">
+              <p class="eyebrow">Reading</p>
+              <h3>Antarctic ice shelf reaches new stability milestone</h3>
+              <p class="body">Researchers report a surprising trend: certain Antarctic ice shelves have shown signs of stabilization due to complex ocean-atmosphere interactions...</p>
+            </div>
+            <div class="bottom-nav light">
+              <span class="active">Home</span>
+              <span>Explore</span>
+              <span>Bookmarks</span>
+              <span>Profile</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="phone-col live">
+          <p class="label">Live preview (toggle)</p>
+          <div class="phone phone-live" data-theme="light">
+            <div class="status-bar">
+              <span>9:41</span>
+              <span class="icons">📶 🔋</span>
+            </div>
+            <div class="top-bar">
+              <div class="logo">DP</div>
+              <div class="search">Search</div>
+              <div class="mode-indicator">☀️</div>
+            </div>
+            <div class="headline-card">
+              <p class="tag">Editors' Pick</p>
+              <h2>Morning briefing: Markets, climate, tech in 5 minutes</h2>
+              <p class="meta">5m ago · Briefing</p>
+            </div>
+            <div class="list">
+              <div class="item">
+                <div>
+                  <p class="title">Quantum chips inch closer to reality</p>
+                  <p class="meta">18m · Tech</p>
+                </div>
+                <span class="pill">Read</span>
+              </div>
+              <div class="item">
+                <div>
+                  <p class="title">Global south leads renewables growth</p>
+                  <p class="meta">42m · Energy</p>
+                </div>
+                <span class="pill">Read</span>
+              </div>
+            </div>
+            <div class="reader">
+              <p class="eyebrow">Reading</p>
+              <h3>Coastal cities test new seawall materials</h3>
+              <p class="body">Trials show hybrid composites can handle stronger storm surges while reducing maintenance costs across the first five pilot cities...</p>
+            </div>
+            <div class="bottom-nav">
+              <span class="active">Home</span>
+              <span>Explore</span>
+              <span>Bookmarks</span>
+              <span>Profile</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="phone-col">
+          <p class="label">Dark mode</p>
+          <div class="phone theme-dark">
+            <div class="status-bar">
+              <span>9:41</span>
+              <span class="icons">📶 🔋</span>
+            </div>
+            <div class="top-bar">
+              <div class="logo">DP</div>
+              <div class="search">Search</div>
+              <div class="mode-indicator dark">🌙</div>
+            </div>
+            <div class="headline-card">
+              <p class="tag">Feature</p>
+              <h2>Inside the push to map the deep ocean floor</h2>
+              <p class="meta">12m ago · Science</p>
+            </div>
+            <div class="list">
+              <div class="item">
+                <div>
+                  <p class="title">Microgrids bring resilience to islands</p>
+                  <p class="meta">25m · Energy</p>
+                </div>
+                <span class="pill">Read</span>
+              </div>
+              <div class="item">
+                <div>
+                  <p class="title">Cities rethink heatwave response</p>
+                  <p class="meta">50m · Climate</p>
+                </div>
+                <span class="pill">Read</span>
+              </div>
+            </div>
+            <div class="reader">
+              <p class="eyebrow">Reading</p>
+              <h3>Indigenous knowledge guiding wildfire strategy</h3>
+              <p class="body">Collaborations across regions are merging traditional burns with predictive modeling, cutting response times and preserving habitats...</p>
+            </div>
+            <div class="bottom-nav dark">
+              <span class="active">Home</span>
+              <span>Explore</span>
+              <span>Bookmarks</span>
+              <span>Profile</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explanation">
+      <div class="shell">
+        <h2>How dark mode improves readability & accessibility</h2>
+        <ul class="notes">
+          <li><strong>Contrast-safe palette:</strong> Text vs. surfaces meets or exceeds WCAG AA (e.g., #E7EDF5 on #0D1117 ≈ 10.9:1).</li>
+          <li><strong>Surface tiers:</strong> Base, card, and elevated layers keep hierarchy clear without losing depth in dark mode.</li>
+          <li><strong>Glare reduction:</strong> Deep backgrounds cut luminance and blue-light glare for late-night reading.</li>
+          <li><strong>Accent restraint:</strong> Blues stay saturated but limited; status pills rely on shape/weight, not just color.</li>
+          <li><strong>Focus/hover states:</strong> Clear outlines and elevation shifts work on both light and dark surfaces.</li>
+          <li><strong>Consistent type rhythm:</strong> Same font sizes/spacing across modes prevents reflow fatigue.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="news.js"></script>
+</body>
+</html>
+

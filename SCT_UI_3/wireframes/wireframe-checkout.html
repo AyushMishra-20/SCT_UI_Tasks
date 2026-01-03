@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe: Checkout</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .section { border: 1px solid #ccc; padding: 20px; margin: 10px 0; }
+        .progress { display: flex; justify-content: space-between; margin-bottom: 20px; }
+        .step { flex: 1; text-align: center; padding: 10px; background: #f0f0f0; }
+        .active { background: #007bff; color: white; }
+        form { display: flex; flex-direction: column; }
+        input { margin: 5px 0; padding: 10px; }
+        button { background: #28a745; color: white; padding: 10px; border: none; cursor: pointer; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Checkout</h1>
+    <div class="progress">
+        <div class="step active">Shipping</div>
+        <div class="step">Payment</div>
+        <div class="step">Review</div>
+    </div>
+    <div class="section">
+        <h2>Shipping Information</h2>
+        <form>
+            <input type="text" placeholder="Full Name">
+            <input type="text" placeholder="Address">
+            <input type="text" placeholder="City">
+            <input type="text" placeholder="ZIP Code">
+            <button>Continue to Payment</button>
+        </form>
+    </div>
+    <div class="section">
+        <h2>Payment Information</h2>
+        <form>
+            <input type="text" placeholder="Card Number">
+            <input type="text" placeholder="Expiry Date">
+            <input type="text" placeholder="CVV">
+            <button>Review Order</button>
+        </form>
+    </div>
+    <div class="section">
+        <h2>Order Summary</h2>
+        <p>Product: $29.99</p>
+        <p>Shipping: $5.00</p>
+        <p>Total: $34.99</p>
+        <button>Place Order</button>
+    </div>
+</body>
+</html>

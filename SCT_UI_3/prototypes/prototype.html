@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High-Fidelity Prototype: Checkout</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 20px; background: #f8f9fa; }
+        .container { max-width: 1200px; margin: 0 auto; display: flex; }
+        .checkout-form { flex: 2; margin-right: 20px; }
+        .order-summary { flex: 1; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .section { background: white; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); overflow: hidden; }
+        .section-header { background: #007bff; color: white; padding: 15px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+        .section-content { padding: 20px; display: none; }
+        .section.active .section-content { display: block; }
+        .progress { display: flex; margin-bottom: 20px; }
+        .progress-step { flex: 1; text-align: center; padding: 10px; background: #e9ecef; margin: 0 5px; border-radius: 4px; }
+        .progress-step.active { background: #007bff; color: white; }
+        form { display: flex; flex-direction: column; }
+        .form-row { display: flex; margin-bottom: 10px; }
+        .form-row > * { flex: 1; margin-right: 10px; }
+        .form-row > *:last-child { margin-right: 0; }
+        input, select { padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        button { background: #28a745; color: white; padding: 12px; border: none; border-radius: 4px; cursor: pointer; margin-top: 10px; }
+        button:hover { background: #218838; }
+        .trust-badges { text-align: center; margin-top: 20px; }
+        .trust-badges img { width: 50px; margin: 0 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="checkout-form">
+            <h1>Checkout</h1>
+            <div class="progress">
+                <div class="progress-step active" id="step1">1. Shipping</div>
+                <div class="progress-step" id="step2">2. Payment</div>
+                <div class="progress-step" id="step3">3. Review</div>
+            </div>
+            <div class="section active" id="shipping">
+                <div class="section-header" onclick="toggleSection('shipping')">
+                    <h2>Shipping Information</h2>
+                    <span>▼</span>
+                </div>
+                <div class="section-content">
+                    <form id="shippingForm">
+                        <div class="form-row">
+                            <input type="text" placeholder="First Name" required>
+                            <input type="text" placeholder="Last Name" required>
+                        </div>
+                        <input type="email" placeholder="Email" required>
+                        <input type="text" placeholder="Address" required>
+                        <div class="form-row">
+                            <input type="text" placeholder="City" required>
+                            <select required>
+                                <option value="">State</option>
+                                <option>CA</option>
+                                <option>NY</option>
+                            </select>
+                            <input type="text" placeholder="ZIP Code" required>
+                        </div>
+                        <button type="button" onclick="nextStep('shipping', 'payment')">Continue to Payment</button>
+                    </form>
+                </div>
+            </div>
+            <div class="section" id="payment">
+                <div class="section-header" onclick="toggleSection('payment')">
+                    <h2>Payment Information</h2>
+                    <span>▼</span>
+                </div>
+                <div class="section-content">
+                    <form id="paymentForm">
+                        <input type="text" placeholder="Card Number" required>
+                        <div class="form-row">
+                            <input type="text" placeholder="MM/YY" required>
+                            <input type="text" placeholder="CVV" required>
+                        </div>
+                        <input type="text" placeholder="Name on Card" required>
+                        <button type="button" onclick="nextStep('payment', 'review')">Review Order</button>
+                    </form>
+                </div>
+            </div>
+            <div class="section" id="review">
+                <div class="section-header" onclick="toggleSection('review')">
+                    <h2>Review & Place Order</h2>
+                    <span>▼</span>
+                </div>
+                <div class="section-content">
+                    <p>Review your order details here.</p>
+                    <button onclick="placeOrder()">Place Order</button>
+                </div>
+            </div>
+        </div>
+        <div class="order-summary">
+            <h2>Order Summary</h2>
+            <p>Product: Wireless Headphones - $29.99</p>
+            <p>Shipping: Standard - $5.00</p>
+            <p>Tax: $2.50</p>
+            <p><strong>Total: $37.49</strong></p>
+            <div class="trust-badges">
+                <img src="https://via.placeholder.com/50x50?text=SSL" alt="SSL Secure">
+                <img src="https://via.placeholder.com/50x50?text=Visa" alt="Visa">
+                <img src="https://via.placeholder.com/50x50?text=PayPal" alt="PayPal">
+            </div>
+        </div>
+    </div>
+    <script>
+        function toggleSection(id) {
+            const section = document.getElementById(id);
+            section.classList.toggle('active');
+        }
+        function nextStep(current, next) {
+            const currentForm = document.getElementById(current + 'Form');
+            if (currentForm.checkValidity()) {
+                document.getElementById(current).classList.remove('active');
+                document.getElementById(next).classList.add('active');
+                document.getElementById('step' + (next === 'payment' ? '2' : '3')).classList.add('active');
+            } else {
+                alert('Please fill in all required fields.');
+            }
+        }
+        function placeOrder() {
+            alert('Order placed successfully!');
+        }
+    </script>
+</body>
+</html>

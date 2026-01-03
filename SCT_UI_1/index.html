@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Domino's | Modern Homepage Redesign</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top-nav">
+    <div class="shell">
+      <div class="nav-left">
+        <div class="logo" aria-label="Domino's">Domino's</div>
+        <button class="pill pill-location" aria-label="Delivery location">
+          <span class="dot"></span>
+          Deliver to 123 Main St
+          <span class="muted">— Change</span>
+        </button>
+      </div>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#deals">Deals</a>
+        <a href="#menu">Menu</a>
+        <a href="#track">Track Order</a>
+        <a href="#rewards">Rewards</a>
+      </nav>
+      <div class="nav-actions">
+        <label class="search">
+          <span class="sr-only">Search menu</span>
+          <input type="search" placeholder="Search menu">
+        </label>
+        <button class="cart-btn" aria-label="Cart with 2 items">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count">2</span>
+        </button>
+        <a class="link" href="#signin">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="menu">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Freshly made, fast to you</p>
+          <h1>Hot pizza at your door in 30 minutes.</h1>
+          <p class="lede">Real-time tracking, safe payments, and your favorite combos — ready when you are.</p>
+          <div class="hero-ctas">
+            <button class="btn primary">Start Order</button>
+            <button class="btn ghost">View Deals</button>
+          </div>
+          <div class="trust-badges">
+            <div class="badge">🚚 30 min avg delivery</div>
+            <div class="badge">🛡️ Safe payments</div>
+            <div class="badge">🥗 Nutrition transparency</div>
+          </div>
+        </div>
+        <div class="hero-media" role="img" aria-label="Delicious pizza with toppings"></div>
+      </div>
+    </section>
+
+    <section class="mode-selector">
+      <div class="shell mode-row">
+        <div class="pill-group" role="group" aria-label="Service mode">
+          <button class="pill active" data-mode="delivery">Delivery</button>
+          <button class="pill" data-mode="carryout">Carryout</button>
+          <button class="pill" data-mode="dinein">Dine-in</button>
+        </div>
+        <div class="address-chip">
+          Saved address • ETA updates with mode
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section" aria-labelledby="popular-title">
+      <div class="shell section-header">
+        <div>
+          <p class="eyebrow">Popular Now</p>
+          <h2 id="popular-title">Top picks near you</h2>
+        </div>
+        <a class="link" href="#menu">View full menu</a>
+      </div>
+      <div class="shell card-grid">
+        <article class="card">
+          <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1548365328-4d1c9c5b2c8f?auto=format&fit=crop&w=800&q=80');"></div>
+          <div class="card-body">
+            <h3>Deluxe Feast</h3>
+            <p>Pepperoni, sausage, veggies on a crispy crust.</p>
+            <div class="card-foot">
+              <span class="price">$14.99</span>
+              <button class="btn small primary">Add</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1601924582971-d6656f3aa9a0?auto=format&fit=crop&w=800&q=80');"></div>
+          <div class="card-body">
+            <h3>Margherita Fresh</h3>
+            <p>Roma tomatoes, fresh basil, extra mozzarella.</p>
+            <div class="card-foot">
+              <span class="price">$12.49</span>
+              <button class="btn small primary">Add</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1528137871618-79d2761e3fd5?auto=format&fit=crop&w=800&q=80');"></div>
+          <div class="card-body">
+            <h3>Chicken Ranch</h3>
+            <p>Grilled chicken, bacon, ranch drizzle, fresh herbs.</p>
+            <div class="card-foot">
+              <span class="price">$13.49</span>
+              <button class="btn small primary">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="configurator" id="track">
+      <div class="shell section-header">
+        <div>
+          <p class="eyebrow">Build Your Order</p>
+          <h2>Customize without the guesswork</h2>
+        </div>
+      </div>
+      <div class="shell config-panel">
+        <div class="tabs" role="tablist" aria-label="Pizza options">
+          <button class="tab active" role="tab" aria-selected="true" data-tab="specialty">Specialty Pizzas</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="build">Build Your Own</button>
+        </div>
+        <div class="tab-content active" data-content="specialty">
+          <div class="list">
+            <div class="list-item">
+              <div>
+                <p class="item-title">Ultimate Pepperoni</p>
+                <p class="item-copy">Double pepperoni, extra cheese, garlic-parm crust.</p>
+              </div>
+              <div class="list-actions">
+                <span class="price">$15.99</span>
+                <button class="btn small primary">Add</button>
+              </div>
+            </div>
+            <div class="list-item">
+              <div>
+                <p class="item-title">Veggie Supreme</p>
+                <p class="item-copy">Peppers, onions, olives, mushrooms, feta.</p>
+              </div>
+              <div class="list-actions">
+                <span class="price">$14.49</span>
+                <button class="btn small primary">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-content" data-content="build">
+          <div class="form-grid">
+            <div class="field">
+              <label>Size</label>
+              <div class="chip-group">
+                <button class="chip active">Small</button>
+                <button class="chip">Medium</button>
+                <button class="chip">Large</button>
+              </div>
+            </div>
+            <div class="field">
+              <label>Crust</label>
+              <select>
+                <option>Hand Tossed</option>
+                <option>Thin Crust</option>
+                <option>Deep Dish</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Toppings</label>
+              <div class="chip-group wrap">
+                <button class="chip">Pepperoni</button>
+                <button class="chip">Mushrooms</button>
+                <button class="chip">Onions</button>
+                <button class="chip">Bacon</button>
+                <button class="chip">Olives</button>
+                <button class="chip">Jalapeños</button>
+              </div>
+            </div>
+          </div>
+          <div class="summary">
+            <div>
+              <p class="item-title">Live price</p>
+              <p class="price">$12.99</p>
+            </div>
+            <button class="btn primary">Add to cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="sticky-summary">
+        <div class="shell sticky-bar">
+          <div>
+            <strong>Your build:</strong> Large • Thin crust • 3 toppings
+          </div>
+          <div class="sticky-actions">
+            <span class="price">$18.49</span>
+            <button class="btn primary">Checkout</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section" id="deals">
+      <div class="shell section-header">
+        <div>
+          <p class="eyebrow">Bundles & Deals</p>
+          <h2>Save more with ready-made combos</h2>
+        </div>
+      </div>
+      <div class="shell deals-row">
+        <article class="deal-card">
+          <div class="deal-head">
+            <span class="badge success">Save 20%</span>
+            <h3>Family Night</h3>
+          </div>
+          <p>2 large pizzas + cheesy bread + 2L drink.</p>
+          <button class="btn ghost">Apply Deal</button>
+        </article>
+        <article class="deal-card">
+          <div class="deal-head">
+            <span class="badge success">Save $5</span>
+            <h3>Solo Saver</h3>
+          </div>
+          <p>Personal pizza + wings + drink.</p>
+          <button class="btn ghost">Apply Deal</button>
+        </article>
+        <article class="deal-card">
+          <div class="deal-head">
+            <span class="badge success">Earn +10 pts</span>
+            <h3>Rewards Boost</h3>
+          </div>
+          <p>Any specialty pizza + dessert.</p>
+          <button class="btn ghost">Apply Deal</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="rewards" id="rewards">
+      <div class="shell rewards-card">
+        <div>
+          <p class="eyebrow">Rewards</p>
+          <h2>30 points away from a free pizza</h2>
+          <p>Earn automatically with every order — track progress live.</p>
+          <div class="progress">
+            <div class="progress-bar" style="width: 70%;"></div>
+          </div>
+        </div>
+        <button class="btn primary">See Rewards</button>
+      </div>
+    </section>
+
+    <section class="stores">
+      <div class="shell section-header">
+        <div>
+          <p class="eyebrow">Stores Near You</p>
+          <h2>Pick the fastest option</h2>
+        </div>
+      </div>
+      <div class="shell store-grid">
+        <div class="map" role="img" aria-label="Map preview of nearby stores"></div>
+        <div class="store-list">
+          <div class="store-item">
+            <div>
+              <p class="item-title">Domino's Downtown</p>
+              <p class="item-copy">0.8 mi • Carryout in 15 min</p>
+            </div>
+            <button class="btn small ghost">Select</button>
+          </div>
+          <div class="store-item">
+            <div>
+              <p class="item-title">Domino's Riverside</p>
+              <p class="item-copy">2.1 mi • Delivery ~30 min</p>
+            </div>
+            <button class="btn small ghost">Select</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-row">
+      <div class="shell trust-grid">
+        <div class="trust-item">📍 Live order tracking</div>
+        <div class="trust-item">💳 Safe payments</div>
+        <div class="trust-item">🥦 Nutrition transparency</div>
+        <div class="trust-item">🕛 24/7 help</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-grid">
+      <div>
+        <h4>Menu</h4>
+        <a href="#menu">Pizzas</a>
+        <a href="#menu">Sides</a>
+        <a href="#menu">Desserts</a>
+      </div>
+      <div>
+        <h4>Deals</h4>
+        <a href="#deals">Coupons</a>
+        <a href="#deals">Bundles</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#track">Track Order</a>
+        <a href="#support">Help Center</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#careers">Careers</a>
+        <a href="#about">About</a>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <div class="logo">Domino's</div>
+      <div class="social">
+        <span aria-hidden="true">👍</span>
+        <span aria-hidden="true">🐦</span>
+        <span aria-hidden="true">📸</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
